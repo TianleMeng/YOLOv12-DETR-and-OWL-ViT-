@@ -1,0 +1,6 @@
+path: /lfs1i3/home/u35f/tianlemeng.u35f/object_detection/object_detection/data/yolo_dataset
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: flower
